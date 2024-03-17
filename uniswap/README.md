@@ -22,7 +22,7 @@ A simple swap bot for Uniswap V3. No guarantees.
 
 ## Mais
 
-Tutorial no blog: https://www.luiztools.com.br/post/como-criar-bot-trader-para-uniswap-em-node-js/
+Tutorial no blog: https://www.luiztools.com.br/post/como-criar-bot-trader-para-uniswap-v3-em-node-js/
 
 Me siga nas redes sociais para novidades: https://about.me/luiztools
 
